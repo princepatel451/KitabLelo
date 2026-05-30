@@ -1,0 +1,1 @@
+export function StarRating({ rating, size }: { rating: number; size: number }) { return null; }
